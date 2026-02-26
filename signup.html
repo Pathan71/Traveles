@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp | EliteEscapes Travels</title>
+    <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/826/826070.png" type="image/svg+xm">
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- custon css -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- preloader images -->
+    <link rel="stylesheet" as="image" href="./images/hero-banner.png">
+    <link rel="stylesheet" as="image" href="./images/preloader.svg">
+</head>
+<body class="login-body">
+
+    <div class="login-container signup-container" data-aos="fade-up">
+        <div class="login-form-box">
+            <div class="form-header">
+                <h2>Create Account</h2>
+                <p>Join our community of 15,000+ explorers.</p>
+            </div>
+
+            <form id="signupForm">
+                <div class="input-row">
+                    <div class="input-field">
+                        <i class="fas fa-user"></i>
+                        <input type="text" id="firstName" placeholder="First Name" required>
+                    </div>
+                    <div class="input-field">
+                        <i class="fas fa-user"></i>
+                        <input type="text" id="lastName" placeholder="Last Name" required>
+                    </div>
+                </div>
+
+                <div class="input-field">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="signupEmail" placeholder="Email Address" required>
+                </div>
+
+                <div class="input-field">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="signupPass" placeholder="Create Password" required>
+                </div>
+
+                <button type="submit" class="login-button" id="signupBtn">Create Account</button>
+
+                <p class="signup-link">Already a member? <a href="login.html">Login here</a></p>
+            </form>
+        </div>
+
+        <div class="login-aside signup-aside" style="background-image: url('https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=800');">
+            <div class="aside-content">
+                <h2 class="logo">Wander<span>Lust</span></h2>
+                <p>Unlock exclusive travel deals, personalized itineraries, and 24/7 global support.</p>
+                <div class="benefit-tag"><i class="fas fa-ticket-alt"></i> 10% Off First Trip</div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+
+<!-- Custom Script -->
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 800, once: true });
+</script>
+
+<!-- icon link -->
+<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</html>

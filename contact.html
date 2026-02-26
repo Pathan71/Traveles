@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | EliteEscapes Travels</title>
+    <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/826/826070.png" type="image/svg+xm">
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- custon css -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- preloader images -->
+    <link rel="stylesheet" as="image" href="./images/hero-banner.png">
+    <link rel="stylesheet" as="image" href="./images/preloader.svg">
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" data-preloader>
+        <div class="preloader-inner">
+            <img src="./images/preloader.svg" alt="">
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="header" data-header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="./images/travel.png" width="187" height="38" alt="">
+                <h1 class="logo-head">EliteEscapes</h1>
+            </a>
+
+            <nav class="navbar" data-navbar>
+                <div class="navbar-top">
+                    <a href="index.html" class="logo">
+                        <img src="./images/travel.png" width="187" height="38" alt="">
+                        <h1 class="logo-head">EliteEscapes</h1>
+                    </a>
+
+                    <button class="nav-toggle-btn" aria-label="close menu" data-nav-toggler="">
+                        <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+                    </button>
+                </div>
+
+                <ul class="navbar-list">
+                    <li class="navbar-item">
+                        <a href="/" class="navbar-link">Home</a>
+                    </li>
+                    <li class="navbar-item">
+                        <a href="about.html" class="navbar-link">About</a>
+                    </li>
+                    <li class="navbar-item">
+                        <a href="service.html" class="navbar-link">Services</a>
+                    </li>
+                    <li class="navbar-item">
+                        <a href="pricing.html" class="navbar-link">Pricing</a>
+                    </li>
+                    <li class="navbar-item">
+                        <a href="contact.html" class="navbar-link active">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="header-action">
+                    <a href="login.html" class="login-btn">Login</a>
+
+                    <a href="signup.html" class="btn btn-primary">Sign Up</a>
+                </div>
+            </nav>
+            <button class="nav-toggle-btn" aria-label="open menu" data-nav-toggler>
+                <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+            </button>
+
+            <div class="overlay" data-overlay data-nav-toggler></div>
+
+        </div>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+        <article>
+            <section class="services-hero"
+                style="background-image: url('https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1350');">
+                <div class="hero-text" data-aos="fade-up">
+                    <h1>Get In Touch</h1>
+                    <p>Have questions? We are here to help you plan your next escape.</p>
+                </div>
+            </section>
+
+            <section class="contact-section">
+                <div class="container">
+                    <div class="contact-wrapper">
+
+                        <div class="contact-info" data-aos="fade-right">
+                            <h2>Contact Information</h2>
+                            <p>Reach out to us via any of these channels. Our team usually responds within 2 hours.</p>
+
+                            <div class="info-item">
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <h4>Call Us</h4>
+                                    <p>+1 (234) 567-890</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email Us</h4>
+                                    <p>hello@wanderlust.com</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Visit Our Office</h4>
+                                    <p>123 Adventure Way, Travel City, NY 10001</p>
+                                </div>
+                            </div>
+
+                            <div class="social-icons">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="contact-form-card" data-aos="fade-left">
+                            <form action="https://formspree.io/f/your-id" method="POST" id="travelContactForm">
+                                <div class="input-group">
+                                    <input type="text" placeholder="Full Name" required>
+                                </div>
+                                <div class="input-group">
+                                    <input type="email" placeholder="Email Address" required>
+                                </div>
+                                <div class="input-group">
+                                    <select>
+                                        <option disabled selected>Select Destination</option>
+                                        <option>Europe</option>
+                                        <option>Asia</option>
+                                        <option>Maldives</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="input-group">
+                                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                                </div>
+                                <button type="submit" class="send-btn">Send Message <i
+                                        class="fas fa-paper-plane"></i></button>
+                            </form>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="map-container" data-aos="fade-up">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sin!4v1677654321000!5m2!1sen!2sin"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </section>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="./images/travel.png" width="187" height="38" alt="">
+                        <h1 class="logo-head">EliteEscapes</h1>
+                    </a>
+                    <p class="footer-text">We always make our customer happy by providing as many choices as possible
+                    </p>
+
+                    <ul class="social-list">
+                        <li>
+                            <a href="#" class="social-link">
+                                <ion-icon name="logo-instagram"></ion-icon>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="social-link">
+                                <ion-icon name="logo-facebook"></ion-icon>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#" class="social-link">
+                                <ion-icon name="logo-twitter"></ion-icon>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <ul class="footer-list">
+                    <li>
+                        <p class="footer-list-title">About</p>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Features</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">News</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Menu</a>
+                    </li>
+                </ul>
+
+                <ul class="footer-list">
+                    <li>
+                        <p class="footer-list-title">Company</p>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Why Company</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Partner With Us</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">FAQ</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Blog</a>
+                    </li>
+                </ul>
+
+                <ul class="footer-list">
+                    <li>
+                        <p class="footer-list-title">Support</p>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Account</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Support Center</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Feedback</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Contact Us</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Accessibility</a>
+                    </li>
+                </ul>
+
+                <div class="footer-list">
+                    <p class="footer-list-title">Get in Touch</p>
+                    <p class="footer-text">Question or feedback? We’d love to hear from you.</p>
+
+                    <form action="" class="input-wrapper">
+                        <input type="email" name="email_address" placeholder="Email Address" autocapitalize="off"
+                            required class="input-field">
+
+                        <button type="submit" class="input-btn" aria-label="send a message">
+                            <ion-icon name="paper-plane-outline" aria-hidden="true"></ion-icon>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">
+                    Copyright 2023. Made by <a href="https://youtube.com/@codewithsadee"
+                        class="copyright-link">skCoding</a>
+                </p>
+                <ul class="footer-bottom-list">
+                    <li>
+                        <a href="#" class="footer-bottom-link">Terms and Condition</a>
+                    </li>
+                    <li>
+                        <a href="#" class="footer-bottom-link">Privacy and Policy</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+<!-- custom script -->
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 800, once: true });
+</script>
+
+<!-- icon link -->
+<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</html>
